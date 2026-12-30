@@ -59,7 +59,7 @@ Both are made by hand in the building, by whoever comes.
 
 There is no programme. The house opens now and then, and a blackboard on the door says when.
 
-> **[Question]** Plans for 2027
+> **[Question]** Plans for 2027?
 
 The rest of the house is still empty. That isn't a problem to be solved. An empty room asks questions.
 
