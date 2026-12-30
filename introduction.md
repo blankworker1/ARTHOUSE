@@ -1,8 +1,8 @@
 # What is an art house?
 
-An art house is an ordinary building that has lost its first use and is opened again by a work of art.
+An art house is an ordinary building that has lost its past use and is opened again by a work of art.
 
-It isn't a gallery. In a gallery, the building is there for the art. In an art house the building is part of the work: its rooms, its past, its neighbours and the street outside.
+It isn't a gallery. In a gallery, the building is a space to display art. In an art house the building is part of the work: its rooms, its past, its neighbours and the street outside.
 
 It usually starts small, with one house, one room or one simple act.
 
