@@ -28,9 +28,9 @@ None of these places began with a plan for the town. Somebody opened a door, pai
 
 The Ex-Laboratorio di Trasformazione is a medieval town house in the historic centre of Bosa.
 
-*Laboratorio di trasformazione* is its official classification: a place where one thing is made into another. For ten years that meant beer. The brewery has moved to the country, the house is empty, and the name still fits.
+*Laboratorio di trasformazione* is its official classification: a place where one thing is made into another. For ten years that meant beer. The brewery has moved out, the house is empty, but the name still fits.
 
-> **[CARL]** Before the brewery: what do you know about the house? Who lived or worked here?
+> **[Question]** Before the brewery: what do you know about the house? Who lived or worked here?
 
 ### The layout
 
@@ -39,13 +39,12 @@ The house is narrow, with one room above another.
 | Floor | Then | Now |
 |---|---|---|
 | **Ground** | Entrance and cold store | *Portachiave* and *Esercitazione*. Six people fill it. |
-| **First room up** | **[CARL]** | **[CARL]** Workshop for keyrings and lifejackets? |
-| **Second room up** | **[CARL]** | **[CARL]** |
-| **Third room up** | **[CARL]** | **[CARL]** |
+| **First floor** | Workshop for keyrings and lifejackets? |
+| **Second floor** | 
+| **Third floor** |
 
-> **[CARL]** Rough room sizes, the stairs, windows and view, and anything left from the brewery. A hand-drawn section of the house would say more than this table.
+> **[Question]** Rough room sizes, the stairs, windows and view, and anything left from the brewery. A hand-drawn section of the house would say more than this table.
 
-> **[CARL]** The blocked-up door onto the higher street: do you want to mention it here?
 
 ### What happens here
 
