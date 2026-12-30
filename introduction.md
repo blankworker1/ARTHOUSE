@@ -24,7 +24,7 @@ Sardinia did it without a house:
 
 None of these places began with a plan for the town. Somebody opened a door, painted a wall or handed out a ribbon. What came next depended on who joined in.
 
-## The one in Bosa
+## ARTHOUSE Bosa
 
 The Ex-Laboratorio di Trasformazione is a medieval town house in the historic centre of Bosa.
 
