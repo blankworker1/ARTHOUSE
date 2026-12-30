@@ -39,7 +39,7 @@ The house is narrow, with one room above another.
 | Floor | Then | Now |
 |---|---|---|
 | **Ground** | Entrance and cold store | *Portachiave* and *Esercitazione*. Six people fill it. |
-| **First floor** | Workshop for keyrings and lifejackets? |
+| **First floor** | | Workshop for keyrings and lifejackets? |
 | **Second floor** | 
 | **Third floor** |
 
